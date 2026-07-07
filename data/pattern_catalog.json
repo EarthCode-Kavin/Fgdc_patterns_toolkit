@@ -5119,7 +5119,7 @@
   "series": 600,
   "series_name": "Sedimentary lithology patterns (Series 600)",
   "usage": "lithology (strat columns/sections)",
-  "description": "Interbedded shaleand limestone (shale dominant) (2nd option)",
+  "description": "Interbedded shale and limestone (shale dominant) (2nd option)",
   "svg": "patterns/svg/674.svg",
   "png": "patterns/png/674.png"
  },
@@ -5470,6 +5470,18 @@
   "description": "Basaltic flows",
   "svg": "patterns/svg/717.svg",
   "png": "patterns/png/717.png"
+ },
+ {
+  "pattern_id": "718",
+  "code": "718",
+  "variant": "default",
+  "variant_color": "default",
+  "series": 700,
+  "series_name": "Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",
+  "usage": "lithology (strat columns/sections)",
+  "description": "Granite (1st option)",
+  "svg": "patterns/svg/718.svg",
+  "png": "patterns/png/718.png"
  },
  {
   "pattern_id": "719",

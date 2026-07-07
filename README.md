@@ -1,6 +1,6 @@
 # FGDC Geologic Patterns Toolkit
 
-**A ready-to-use Python toolkit for the complete FGDC geologic map pattern library — 471 SVG + PNG patterns, a machine-readable catalog, plotting utilities, gallery contact sheets, and worked Jupyter notebooks.**
+**A ready-to-use Python toolkit for the complete FGDC geologic map pattern library — 472 SVG + PNG patterns, a machine-readable catalog, plotting utilities, gallery contact sheets, and worked Jupyter notebooks.**
 
 ![Example stratigraphic column](gallery/example_strat_column.png)
 
@@ -8,15 +8,16 @@
 
 | Path | Contents |
 |------|----------|
-| `patterns/svg/` | All **471** patterns as SVG (web maps, Inkscape/Illustrator, D3/Leaflet `<pattern>` fills) |
-| `patterns/png/` | The same 471 patterns as PNG (matplotlib, QGIS, GIMP, reports) |
+| `patterns/svg/` | All **472** patterns as SVG (web maps, Inkscape/Illustrator, D3/Leaflet `<pattern>` fills) |
+| `patterns/png/` | The same 472 patterns as PNG (matplotlib, QGIS, GIMP, reports) |
 | `data/pattern_catalog.csv` / `.json` | Machine-readable catalog: code, series, color variant, usage class, FGDC lithology description, file paths |
 | `scripts/fgdc_patterns.py` | Python helper library — search patterns, fill polygons, draw strat columns |
 | `scripts/build_catalog.py` | Regenerates the catalog from the pattern files + FGDC chart |
 | `scripts/build_gallery.py` | Regenerates contact sheets + `docs/pattern_index.md` |
+| `scripts/example_coastal_log.py` | Worked example: a fully labeled coastal sediment core log |
 | `notebooks/` | Three executed Jupyter notebooks (explorer, strat column, map fills) |
 | `gallery/` | Contact-sheet previews of every series + example figures |
-| `docs/pattern_index.md` | Full markdown table of all 206 codes, variants, and descriptions |
+| `docs/pattern_index.md` | Full markdown table of all 207 codes, variants, and descriptions |
 | `docs/fgdc-geolsym-patternchart.txt` | Original FGDC pattern-chart text (code → lithology names) |
 
 ## Quick start
@@ -66,6 +67,19 @@ Browse everything visually in [`gallery/GALLERY.md`](gallery/GALLERY.md) or as a
 
 ![Mock geologic map with FGDC area patterns](gallery/example_map_fills.png)
 
+## Worked example: coastal sediment core log
+
+`scripts/example_coastal_log.py` draws a fully labeled measured-section log of a
+synthetic Holocene coastal barrier–lagoon core: depth scale, bed width scaled to
+grain size (clay → gravel), FGDC Series 600 pattern fills, facies descriptions
+with leader lines, and a pattern legend keyed to FGDC-STD-013-2006.
+
+```bash
+python scripts/example_coastal_log.py   # -> gallery/example_coastal_log.png
+```
+
+![Labeled coastal sediment core log](gallery/example_coastal_log.png)
+
 ## Notebooks
 
 1. **`01_pattern_explorer.ipynb`** — load the catalog, search by lithology keyword, compare color variants, browse series grids.
@@ -94,6 +108,10 @@ If you use these patterns, please cite the official standard:
 The SVG/PNG extraction of the pattern library was performed by **Daven Quinn**:
 
 > Quinn, D.P., *geologic-patterns: The entire FGDC pattern library extracted to SVG and PNG for use on the modern web*, GitHub repository, <https://github.com/davenquinn/geologic-patterns>.
+
+Pattern **718 (Granite, 1st option)** is absent from that extraction; this
+toolkit recovers it directly from the official FGDC Pattern Chart PDF
+(USGS Techniques and Methods 11-A2), verified against the printed chart.
 
 A `CITATION.cff` file is included for citation managers.
 

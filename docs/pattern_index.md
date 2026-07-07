@@ -165,7 +165,7 @@ All 471 pattern files (206 codes) with color variants and FGDC lithology descrip
 | 671 | default | 600 | lithology (strat columns/sections) | Interbedded ripple-bedded sandstone and shale |
 | 672 | default | 600 | lithology (strat columns/sections) | Interbedded shale and silty limestone (shale dominant) |
 | 673 | default | 600 | lithology (strat columns/sections) | Interbedded shale and limestone (shale dominant) (1st option) |
-| 674 | default | 600 | lithology (strat columns/sections) | Interbedded shaleand limestone (shale dominant) (2nd option) |
+| 674 | default | 600 | lithology (strat columns/sections) | Interbedded shale and limestone (shale dominant) (2nd option) |
 | 675 | default | 600 | lithology (strat columns/sections) | Interbedded calcareous shale and limestone (shale dominant) |
 | 676 | default | 600 | lithology (strat columns/sections) | Interbedded silty limestone and shale |
 | 677 | default | 600 | lithology (strat columns/sections) | Interbedded limestone and shale (1st option) |
@@ -195,6 +195,7 @@ All 471 pattern files (206 codes) with color variants and FGDC lithology descrip
 | 715 | default | 700 | lithology (strat columns/sections) | Volcanic breccia or agglomerate |
 | 716 | default | 700 | lithology (strat columns/sections) | Zeolitic rock |
 | 717 | default | 700 | lithology (strat columns/sections) | Basaltic flows |
+| 718 | default | 700 | lithology (strat columns/sections) | Granite (1st option) |
 | 719 | default | 700 | lithology (strat columns/sections) | Granite (2nd option) |
 | 720 | default | 700 | lithology (strat columns/sections) | Banded igneous rock |
 | 721 | default | 700 | lithology (strat columns/sections) | Igneous rock (1st option) |
