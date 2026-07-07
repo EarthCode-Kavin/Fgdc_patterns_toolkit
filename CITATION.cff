@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this toolkit, please cite the FGDC standard and the upstream extraction as below."
+title: "FGDC Geologic Patterns Toolkit"
+type: software
+license: CC0-1.0
+repository-code: "https://github.com/EarthCode-Kavin/fgdc-patterns-toolkit"
+abstract: >-
+  Ready-to-use toolkit for the FGDC Digital Cartographic Standard for
+  Geologic Map Symbolization pattern library: 471 SVG/PNG patterns, a
+  machine-readable catalog, Python plotting utilities, and Jupyter notebooks
+  for stratigraphic columns and geologic map fills.
+references:
+  - type: standard
+    title: "FGDC Digital Cartographic Standard for Geologic Map Symbolization"
+    authors:
+      - name: "Federal Geographic Data Committee (prepared by the U.S. Geological Survey)"
+    year: 2006
+    number: "FGDC-STD-013-2006"
+    url: "https://ngmdb.usgs.gov/fgdc_gds/geolsymstd.php"
+  - type: software
+    title: "geologic-patterns: The entire FGDC pattern library extracted to SVG and PNG"
+    authors:
+      - family-names: Quinn
+        given-names: Daven P.
+    url: "https://github.com/davenquinn/geologic-patterns"

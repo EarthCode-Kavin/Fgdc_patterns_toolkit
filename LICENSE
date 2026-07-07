@@ -1,0 +1,17 @@
+CC0 1.0 Universal (Public Domain Dedication)
+
+The FGDC geologic map symbology reproduced in this repository is a work of
+the United States federal government (FGDC-STD-013-2006) and is in the
+public domain.
+
+The SVG/PNG extraction of the patterns is by Daven Quinn
+(https://github.com/davenquinn/geologic-patterns), released under CC0.
+
+All additional code, catalog data, documentation, and notebooks in this
+toolkit are likewise dedicated to the public domain under the Creative
+Commons CC0 1.0 Universal license:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission. Citation of the FGDC standard is
+requested as good scholarly practice.

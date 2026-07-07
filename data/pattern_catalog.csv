@@ -1,0 +1,472 @@
+pattern_id,code,variant,variant_color,series,series_name,usage,description,svg,png
+101-C,101,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/101-C.svg,patterns/png/101-C.png
+101-DO,101,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/101-DO.svg,patterns/png/101-DO.png
+101-K,101,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/101-K.svg,patterns/png/101-K.png
+101-M,101,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/101-M.svg,patterns/png/101-M.png
+102-C,102,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/102-C.svg,patterns/png/102-C.png
+102-DO,102,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/102-DO.svg,patterns/png/102-DO.png
+102-K,102,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/102-K.svg,patterns/png/102-K.png
+102-M,102,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/102-M.svg,patterns/png/102-M.png
+102-R,102,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/102-R.svg,patterns/png/102-R.png
+103-C,103,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/103-C.svg,patterns/png/103-C.png
+103-DO,103,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/103-DO.svg,patterns/png/103-DO.png
+103-K,103,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/103-K.svg,patterns/png/103-K.png
+103-M,103,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/103-M.svg,patterns/png/103-M.png
+104-C,104,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/104-C.svg,patterns/png/104-C.png
+104-DO,104,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/104-DO.svg,patterns/png/104-DO.png
+104-K,104,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/104-K.svg,patterns/png/104-K.png
+104-M,104,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/104-M.svg,patterns/png/104-M.png
+105-C,105,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/105-C.svg,patterns/png/105-C.png
+105-DO,105,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/105-DO.svg,patterns/png/105-DO.png
+105-K,105,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/105-K.svg,patterns/png/105-K.png
+105-M,105,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/105-M.svg,patterns/png/105-M.png
+106-C,106,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/106-C.svg,patterns/png/106-C.png
+106-DO,106,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/106-DO.svg,patterns/png/106-DO.png
+106-K,106,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/106-K.svg,patterns/png/106-K.png
+106-M,106,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/106-M.svg,patterns/png/106-M.png
+114-C,114,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/114-C.svg,patterns/png/114-C.png
+114-DO,114,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/114-DO.svg,patterns/png/114-DO.png
+114-K,114,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/114-K.svg,patterns/png/114-K.png
+114-M,114,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/114-M.svg,patterns/png/114-M.png
+116-C,116,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/116-C.svg,patterns/png/116-C.png
+116-DO,116,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/116-DO.svg,patterns/png/116-DO.png
+116-K,116,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/116-K.svg,patterns/png/116-K.png
+116-M,116,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/116-M.svg,patterns/png/116-M.png
+117-C,117,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/117-C.svg,patterns/png/117-C.png
+117-DO,117,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/117-DO.svg,patterns/png/117-DO.png
+117-K,117,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/117-K.svg,patterns/png/117-K.png
+117-M,117,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/117-M.svg,patterns/png/117-M.png
+117-R,117,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/117-R.svg,patterns/png/117-R.png
+118-C,118,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/118-C.svg,patterns/png/118-C.png
+118-DO,118,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/118-DO.svg,patterns/png/118-DO.png
+118-K,118,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/118-K.svg,patterns/png/118-K.png
+118-M,118,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/118-M.svg,patterns/png/118-M.png
+119-C,119,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/119-C.svg,patterns/png/119-C.png
+119-DO,119,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/119-DO.svg,patterns/png/119-DO.png
+119-K,119,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/119-K.svg,patterns/png/119-K.png
+119-M,119,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/119-M.svg,patterns/png/119-M.png
+119-R,119,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/119-R.svg,patterns/png/119-R.png
+120-C,120,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/120-C.svg,patterns/png/120-C.png
+120-DO,120,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/120-DO.svg,patterns/png/120-DO.png
+120-K,120,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/120-K.svg,patterns/png/120-K.png
+120-M,120,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/120-M.svg,patterns/png/120-M.png
+121-C,121,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/121-C.svg,patterns/png/121-C.png
+121-DO,121,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/121-DO.svg,patterns/png/121-DO.png
+121-K,121,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/121-K.svg,patterns/png/121-K.png
+121-M,121,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/121-M.svg,patterns/png/121-M.png
+121-R,121,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/121-R.svg,patterns/png/121-R.png
+122-C,122,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/122-C.svg,patterns/png/122-C.png
+122-DO,122,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/122-DO.svg,patterns/png/122-DO.png
+122-K,122,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/122-K.svg,patterns/png/122-K.png
+122-M,122,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/122-M.svg,patterns/png/122-M.png
+123-C,123,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/123-C.svg,patterns/png/123-C.png
+123-DO,123,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/123-DO.svg,patterns/png/123-DO.png
+123-K,123,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/123-K.svg,patterns/png/123-K.png
+123-M,123,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/123-M.svg,patterns/png/123-M.png
+124-C,124,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/124-C.svg,patterns/png/124-C.png
+124-DO,124,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/124-DO.svg,patterns/png/124-DO.png
+124-K,124,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/124-K.svg,patterns/png/124-K.png
+124-M,124,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/124-M.svg,patterns/png/124-M.png
+132-B,132,B,brown,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/132-B.svg,patterns/png/132-B.png
+132-C,132,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/132-C.svg,patterns/png/132-C.png
+132-DO,132,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/132-DO.svg,patterns/png/132-DO.png
+132-K,132,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/132-K.svg,patterns/png/132-K.png
+132-M,132,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/132-M.svg,patterns/png/132-M.png
+134-C,134,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/134-C.svg,patterns/png/134-C.png
+134-DO,134,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/134-DO.svg,patterns/png/134-DO.png
+134-K,134,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/134-K.svg,patterns/png/134-K.png
+134-M,134,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/134-M.svg,patterns/png/134-M.png
+134-R,134,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/134-R.svg,patterns/png/134-R.png
+135-B,135,B,brown,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/135-B.svg,patterns/png/135-B.png
+135-C,135,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/135-C.svg,patterns/png/135-C.png
+135-DO,135,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/135-DO.svg,patterns/png/135-DO.png
+135-K,135,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/135-K.svg,patterns/png/135-K.png
+135-M,135,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/135-M.svg,patterns/png/135-M.png
+136-C,136,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/136-C.svg,patterns/png/136-C.png
+136-DO,136,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/136-DO.svg,patterns/png/136-DO.png
+136-K,136,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/136-K.svg,patterns/png/136-K.png
+136-M,136,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/136-M.svg,patterns/png/136-M.png
+136-R,136,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/136-R.svg,patterns/png/136-R.png
+137-C,137,C,cyan,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/137-C.svg,patterns/png/137-C.png
+137-DO,137,DO,dropout (white/knockout),100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/137-DO.svg,patterns/png/137-DO.png
+137-K,137,K,black,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/137-K.svg,patterns/png/137-K.png
+137-M,137,M,magenta,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/137-M.svg,patterns/png/137-M.png
+137-R,137,R,red,100,Surficial patterns (Series 100),map-unit area fill,,patterns/svg/137-R.svg,patterns/png/137-R.png
+201-C,201,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/201-C.svg,patterns/png/201-C.png
+201-DO,201,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/201-DO.svg,patterns/png/201-DO.png
+201-K,201,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/201-K.svg,patterns/png/201-K.png
+201-M,201,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/201-M.svg,patterns/png/201-M.png
+202-C,202,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/202-C.svg,patterns/png/202-C.png
+202-DO,202,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/202-DO.svg,patterns/png/202-DO.png
+202-K,202,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/202-K.svg,patterns/png/202-K.png
+202-M,202,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/202-M.svg,patterns/png/202-M.png
+204-C,204,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/204-C.svg,patterns/png/204-C.png
+204-DO,204,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/204-DO.svg,patterns/png/204-DO.png
+204-K,204,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/204-K.svg,patterns/png/204-K.png
+204-M,204,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/204-M.svg,patterns/png/204-M.png
+206-C,206,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/206-C.svg,patterns/png/206-C.png
+206-DO,206,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/206-DO.svg,patterns/png/206-DO.png
+206-K,206,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/206-K.svg,patterns/png/206-K.png
+206-M,206,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/206-M.svg,patterns/png/206-M.png
+207-C,207,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/207-C.svg,patterns/png/207-C.png
+207-DO,207,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/207-DO.svg,patterns/png/207-DO.png
+207-K,207,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/207-K.svg,patterns/png/207-K.png
+207-M,207,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/207-M.svg,patterns/png/207-M.png
+214-C,214,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/214-C.svg,patterns/png/214-C.png
+214-DO,214,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/214-DO.svg,patterns/png/214-DO.png
+214-K,214,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/214-K.svg,patterns/png/214-K.png
+214-M,214,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/214-M.svg,patterns/png/214-M.png
+215-C,215,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/215-C.svg,patterns/png/215-C.png
+215-DO,215,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/215-DO.svg,patterns/png/215-DO.png
+215-K,215,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/215-K.svg,patterns/png/215-K.png
+215-M,215,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/215-M.svg,patterns/png/215-M.png
+216-C,216,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/216-C.svg,patterns/png/216-C.png
+216-DO,216,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/216-DO.svg,patterns/png/216-DO.png
+216-K,216,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/216-K.svg,patterns/png/216-K.png
+216-M,216,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/216-M.svg,patterns/png/216-M.png
+217-C,217,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/217-C.svg,patterns/png/217-C.png
+217-DO,217,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/217-DO.svg,patterns/png/217-DO.png
+217-K,217,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/217-K.svg,patterns/png/217-K.png
+217-M,217,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/217-M.svg,patterns/png/217-M.png
+218-C,218,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/218-C.svg,patterns/png/218-C.png
+218-DO,218,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/218-DO.svg,patterns/png/218-DO.png
+218-K,218,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/218-K.svg,patterns/png/218-K.png
+218-M,218,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/218-M.svg,patterns/png/218-M.png
+219-C,219,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/219-C.svg,patterns/png/219-C.png
+219-DO,219,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/219-DO.svg,patterns/png/219-DO.png
+219-K,219,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/219-K.svg,patterns/png/219-K.png
+219-M,219,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/219-M.svg,patterns/png/219-M.png
+226-C,226,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/226-C.svg,patterns/png/226-C.png
+226-DO,226,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/226-DO.svg,patterns/png/226-DO.png
+226-K,226,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/226-K.svg,patterns/png/226-K.png
+226-M,226,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/226-M.svg,patterns/png/226-M.png
+226-R,226,R,red,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/226-R.svg,patterns/png/226-R.png
+228-C,228,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/228-C.svg,patterns/png/228-C.png
+228-DO,228,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/228-DO.svg,patterns/png/228-DO.png
+228-K,228,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/228-K.svg,patterns/png/228-K.png
+228-M,228,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/228-M.svg,patterns/png/228-M.png
+229-C,229,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/229-C.svg,patterns/png/229-C.png
+229-DO,229,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/229-DO.svg,patterns/png/229-DO.png
+229-K,229,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/229-K.svg,patterns/png/229-K.png
+229-M,229,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/229-M.svg,patterns/png/229-M.png
+229-R,229,R,red,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/229-R.svg,patterns/png/229-R.png
+230-C,230,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/230-C.svg,patterns/png/230-C.png
+230-DO,230,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/230-DO.svg,patterns/png/230-DO.png
+230-K,230,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/230-K.svg,patterns/png/230-K.png
+230-M,230,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/230-M.svg,patterns/png/230-M.png
+231-C,231,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/231-C.svg,patterns/png/231-C.png
+231-DO,231,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/231-DO.svg,patterns/png/231-DO.png
+231-K,231,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/231-K.svg,patterns/png/231-K.png
+231-M,231,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/231-M.svg,patterns/png/231-M.png
+232-B,232,B,brown,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/232-B.svg,patterns/png/232-B.png
+232-C,232,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/232-C.svg,patterns/png/232-C.png
+232-DO,232,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/232-DO.svg,patterns/png/232-DO.png
+232-K,232,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/232-K.svg,patterns/png/232-K.png
+232-M,232,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/232-M.svg,patterns/png/232-M.png
+233-C,233,C,cyan,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/233-C.svg,patterns/png/233-C.png
+233-DO,233,DO,dropout (white/knockout),200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/233-DO.svg,patterns/png/233-DO.png
+233-K,233,K,black,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/233-K.svg,patterns/png/233-K.png
+233-M,233,M,magenta,200,Sedimentary patterns (Series 200),map-unit area fill,,patterns/svg/233-M.svg,patterns/png/233-M.png
+301-C,301,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/301-C.svg,patterns/png/301-C.png
+301-DO,301,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/301-DO.svg,patterns/png/301-DO.png
+301-K,301,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/301-K.svg,patterns/png/301-K.png
+301-M,301,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/301-M.svg,patterns/png/301-M.png
+302-C,302,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/302-C.svg,patterns/png/302-C.png
+302-DO,302,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/302-DO.svg,patterns/png/302-DO.png
+302-K,302,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/302-K.svg,patterns/png/302-K.png
+302-M,302,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/302-M.svg,patterns/png/302-M.png
+303-C,303,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/303-C.svg,patterns/png/303-C.png
+303-DO,303,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/303-DO.svg,patterns/png/303-DO.png
+303-K,303,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/303-K.svg,patterns/png/303-K.png
+303-M,303,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/303-M.svg,patterns/png/303-M.png
+304-C,304,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/304-C.svg,patterns/png/304-C.png
+304-DO,304,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/304-DO.svg,patterns/png/304-DO.png
+304-K,304,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/304-K.svg,patterns/png/304-K.png
+304-M,304,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/304-M.svg,patterns/png/304-M.png
+305-C,305,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/305-C.svg,patterns/png/305-C.png
+305-DO,305,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/305-DO.svg,patterns/png/305-DO.png
+305-K,305,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/305-K.svg,patterns/png/305-K.png
+305-M,305,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/305-M.svg,patterns/png/305-M.png
+306-C,306,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/306-C.svg,patterns/png/306-C.png
+306-DO,306,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/306-DO.svg,patterns/png/306-DO.png
+306-K,306,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/306-K.svg,patterns/png/306-K.png
+306-M,306,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/306-M.svg,patterns/png/306-M.png
+313-C,313,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/313-C.svg,patterns/png/313-C.png
+313-DO,313,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/313-DO.svg,patterns/png/313-DO.png
+313-K,313,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/313-K.svg,patterns/png/313-K.png
+313-M,313,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/313-M.svg,patterns/png/313-M.png
+314-C,314,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/314-C.svg,patterns/png/314-C.png
+314-DO,314,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/314-DO.svg,patterns/png/314-DO.png
+314-K,314,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/314-K.svg,patterns/png/314-K.png
+314-M,314,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/314-M.svg,patterns/png/314-M.png
+315-C,315,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/315-C.svg,patterns/png/315-C.png
+315-DO,315,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/315-DO.svg,patterns/png/315-DO.png
+315-K,315,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/315-K.svg,patterns/png/315-K.png
+315-M,315,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/315-M.svg,patterns/png/315-M.png
+316-C,316,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/316-C.svg,patterns/png/316-C.png
+316-DO,316,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/316-DO.svg,patterns/png/316-DO.png
+316-K,316,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/316-K.svg,patterns/png/316-K.png
+316-M,316,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/316-M.svg,patterns/png/316-M.png
+317-C,317,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/317-C.svg,patterns/png/317-C.png
+317-DO,317,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/317-DO.svg,patterns/png/317-DO.png
+317-K,317,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/317-K.svg,patterns/png/317-K.png
+317-M,317,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/317-M.svg,patterns/png/317-M.png
+317-R,317,R,red,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/317-R.svg,patterns/png/317-R.png
+318-C,318,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/318-C.svg,patterns/png/318-C.png
+318-DO,318,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/318-DO.svg,patterns/png/318-DO.png
+318-K,318,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/318-K.svg,patterns/png/318-K.png
+318-M,318,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/318-M.svg,patterns/png/318-M.png
+319-C,319,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/319-C.svg,patterns/png/319-C.png
+319-DO,319,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/319-DO.svg,patterns/png/319-DO.png
+319-K,319,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/319-K.svg,patterns/png/319-K.png
+319-M,319,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/319-M.svg,patterns/png/319-M.png
+327-C,327,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/327-C.svg,patterns/png/327-C.png
+327-DO,327,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/327-DO.svg,patterns/png/327-DO.png
+327-K,327,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/327-K.svg,patterns/png/327-K.png
+327-M,327,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/327-M.svg,patterns/png/327-M.png
+327-R,327,R,red,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/327-R.svg,patterns/png/327-R.png
+328-C,328,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/328-C.svg,patterns/png/328-C.png
+328-DO,328,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/328-DO.svg,patterns/png/328-DO.png
+328-K,328,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/328-K.svg,patterns/png/328-K.png
+328-M,328,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/328-M.svg,patterns/png/328-M.png
+328-R,328,R,red,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/328-R.svg,patterns/png/328-R.png
+330-C,330,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/330-C.svg,patterns/png/330-C.png
+330-DO,330,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/330-DO.svg,patterns/png/330-DO.png
+330-K,330,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/330-K.svg,patterns/png/330-K.png
+330-M,330,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/330-M.svg,patterns/png/330-M.png
+331-C,331,C,cyan,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/331-C.svg,patterns/png/331-C.png
+331-DO,331,DO,dropout (white/knockout),300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/331-DO.svg,patterns/png/331-DO.png
+331-K,331,K,black,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/331-K.svg,patterns/png/331-K.png
+331-M,331,M,magenta,300,Igneous patterns (Series 300),map-unit area fill,,patterns/svg/331-M.svg,patterns/png/331-M.png
+401-C,401,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/401-C.svg,patterns/png/401-C.png
+401-DO,401,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/401-DO.svg,patterns/png/401-DO.png
+401-K,401,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/401-K.svg,patterns/png/401-K.png
+401-M,401,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/401-M.svg,patterns/png/401-M.png
+402-C,402,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/402-C.svg,patterns/png/402-C.png
+402-DO,402,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/402-DO.svg,patterns/png/402-DO.png
+402-K,402,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/402-K.svg,patterns/png/402-K.png
+402-M,402,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/402-M.svg,patterns/png/402-M.png
+403-C,403,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/403-C.svg,patterns/png/403-C.png
+403-DO,403,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/403-DO.svg,patterns/png/403-DO.png
+403-K,403,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/403-K.svg,patterns/png/403-K.png
+403-M,403,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/403-M.svg,patterns/png/403-M.png
+405-C,405,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/405-C.svg,patterns/png/405-C.png
+405-DO,405,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/405-DO.svg,patterns/png/405-DO.png
+405-K,405,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/405-K.svg,patterns/png/405-K.png
+405-M,405,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/405-M.svg,patterns/png/405-M.png
+405-R,405,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/405-R.svg,patterns/png/405-R.png
+406-C,406,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/406-C.svg,patterns/png/406-C.png
+406-DO,406,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/406-DO.svg,patterns/png/406-DO.png
+406-K,406,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/406-K.svg,patterns/png/406-K.png
+406-M,406,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/406-M.svg,patterns/png/406-M.png
+406-R,406,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/406-R.svg,patterns/png/406-R.png
+411-C,411,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/411-C.svg,patterns/png/411-C.png
+411-DO,411,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/411-DO.svg,patterns/png/411-DO.png
+411-K,411,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/411-K.svg,patterns/png/411-K.png
+411-M,411,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/411-M.svg,patterns/png/411-M.png
+412-C,412,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/412-C.svg,patterns/png/412-C.png
+412-DO,412,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/412-DO.svg,patterns/png/412-DO.png
+412-K,412,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/412-K.svg,patterns/png/412-K.png
+412-M,412,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/412-M.svg,patterns/png/412-M.png
+416-C,416,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/416-C.svg,patterns/png/416-C.png
+416-DO,416,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/416-DO.svg,patterns/png/416-DO.png
+416-K,416,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/416-K.svg,patterns/png/416-K.png
+416-M,416,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/416-M.svg,patterns/png/416-M.png
+417-C,417,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/417-C.svg,patterns/png/417-C.png
+417-DO,417,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/417-DO.svg,patterns/png/417-DO.png
+417-K,417,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/417-K.svg,patterns/png/417-K.png
+417-M,417,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/417-M.svg,patterns/png/417-M.png
+418-C,418,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/418-C.svg,patterns/png/418-C.png
+418-DO,418,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/418-DO.svg,patterns/png/418-DO.png
+418-K,418,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/418-K.svg,patterns/png/418-K.png
+418-M,418,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/418-M.svg,patterns/png/418-M.png
+419-C,419,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/419-C.svg,patterns/png/419-C.png
+419-DO,419,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/419-DO.svg,patterns/png/419-DO.png
+419-K,419,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/419-K.svg,patterns/png/419-K.png
+419-M,419,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/419-M.svg,patterns/png/419-M.png
+419-R,419,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/419-R.svg,patterns/png/419-R.png
+420-C,420,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/420-C.svg,patterns/png/420-C.png
+420-K,420,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/420-K.svg,patterns/png/420-K.png
+423-C,423,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/423-C.svg,patterns/png/423-C.png
+423-K,423,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/423-K.svg,patterns/png/423-K.png
+424-C,424,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/424-C.svg,patterns/png/424-C.png
+424-K,424,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/424-K.svg,patterns/png/424-K.png
+426-CMYK,426,CMYK,full CMYK color,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/426-CMYK.svg,patterns/png/426-CMYK.png
+427-K,427,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/427-K.svg,patterns/png/427-K.png
+427-R,427,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/427-R.svg,patterns/png/427-R.png
+428-C,428,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/428-C.svg,patterns/png/428-C.png
+428-DO,428,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/428-DO.svg,patterns/png/428-DO.png
+428-K,428,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/428-K.svg,patterns/png/428-K.png
+428-M,428,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/428-M.svg,patterns/png/428-M.png
+428-R,428,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/428-R.svg,patterns/png/428-R.png
+429-C,429,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/429-C.svg,patterns/png/429-C.png
+429-DO,429,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/429-DO.svg,patterns/png/429-DO.png
+429-K,429,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/429-K.svg,patterns/png/429-K.png
+429-M,429,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/429-M.svg,patterns/png/429-M.png
+429-R,429,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/429-R.svg,patterns/png/429-R.png
+430-C,430,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/430-C.svg,patterns/png/430-C.png
+430-DO,430,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/430-DO.svg,patterns/png/430-DO.png
+430-K,430,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/430-K.svg,patterns/png/430-K.png
+430-M,430,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/430-M.svg,patterns/png/430-M.png
+431-C,431,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/431-C.svg,patterns/png/431-C.png
+431-DO,431,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/431-DO.svg,patterns/png/431-DO.png
+431-K,431,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/431-K.svg,patterns/png/431-K.png
+431-M,431,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/431-M.svg,patterns/png/431-M.png
+432-C,432,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/432-C.svg,patterns/png/432-C.png
+432-DO,432,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/432-DO.svg,patterns/png/432-DO.png
+432-K,432,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/432-K.svg,patterns/png/432-K.png
+432-M,432,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/432-M.svg,patterns/png/432-M.png
+433-C,433,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/433-C.svg,patterns/png/433-C.png
+433-DO,433,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/433-DO.svg,patterns/png/433-DO.png
+433-K,433,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/433-K.svg,patterns/png/433-K.png
+433-M,433,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/433-M.svg,patterns/png/433-M.png
+434-C,434,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/434-C.svg,patterns/png/434-C.png
+434-DO,434,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/434-DO.svg,patterns/png/434-DO.png
+434-K,434,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/434-K.svg,patterns/png/434-K.png
+434-M,434,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/434-M.svg,patterns/png/434-M.png
+434-R,434,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/434-R.svg,patterns/png/434-R.png
+435-C,435,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/435-C.svg,patterns/png/435-C.png
+435-DO,435,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/435-DO.svg,patterns/png/435-DO.png
+435-K,435,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/435-K.svg,patterns/png/435-K.png
+435-M,435,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/435-M.svg,patterns/png/435-M.png
+435-R,435,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/435-R.svg,patterns/png/435-R.png
+436-C,436,C,cyan,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/436-C.svg,patterns/png/436-C.png
+436-DO,436,DO,dropout (white/knockout),400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/436-DO.svg,patterns/png/436-DO.png
+436-K,436,K,black,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/436-K.svg,patterns/png/436-K.png
+436-M,436,M,magenta,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/436-M.svg,patterns/png/436-M.png
+436-R,436,R,red,400,Miscellaneous and metamorphic patterns (Series 400),map-unit area fill,,patterns/svg/436-R.svg,patterns/png/436-R.png
+521-C,521,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/521-C.svg,patterns/png/521-C.png
+521-K,521,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/521-K.svg,patterns/png/521-K.png
+522-C,522,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/522-C.svg,patterns/png/522-C.png
+522-K,522,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/522-K.svg,patterns/png/522-K.png
+523-C,523,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/523-C.svg,patterns/png/523-C.png
+523-DO,523,DO,dropout (white/knockout),500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/523-DO.svg,patterns/png/523-DO.png
+523-K,523,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/523-K.svg,patterns/png/523-K.png
+524-C,524,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/524-C.svg,patterns/png/524-C.png
+524-K,524,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/524-K.svg,patterns/png/524-K.png
+591-C,591,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/591-C.svg,patterns/png/591-C.png
+591-K,591,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/591-K.svg,patterns/png/591-K.png
+592-C,592,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/592-C.svg,patterns/png/592-C.png
+592-K,592,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/592-K.svg,patterns/png/592-K.png
+593-C,593,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/593-C.svg,patterns/png/593-C.png
+593-K,593,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/593-K.svg,patterns/png/593-K.png
+594-C,594,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/594-C.svg,patterns/png/594-C.png
+594-K,594,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/594-K.svg,patterns/png/594-K.png
+595-C,595,C,cyan,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/595-C.svg,patterns/png/595-C.png
+595-K,595,K,black,500,Glacial and periglacial patterns (Series 500),map-unit area fill,,patterns/svg/595-K.svg,patterns/png/595-K.png
+601,601,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Gravel or conglomerate (1st option),patterns/svg/601.svg,patterns/png/601.png
+602,602,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Gravel or conglomerate (2nd option),patterns/svg/602.svg,patterns/png/602.png
+603,603,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Crossbedded gravel or conglomerate,patterns/svg/603.svg,patterns/png/603.png
+605,605,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Breccia (1st option),patterns/svg/605.svg,patterns/png/605.png
+606,606,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Breccia (2nd option),patterns/svg/606.svg,patterns/png/606.png
+607,607,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Massive sand or sandstone,patterns/svg/607.svg,patterns/png/607.png
+608,608,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Bedded sand or sandstone,patterns/svg/608.svg,patterns/png/608.png
+609,609,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Crossbedded sand or sandstone (1st option),patterns/svg/609.svg,patterns/png/609.png
+610,610,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Crossbedded sand or sandstone (2nd option),patterns/svg/610.svg,patterns/png/610.png
+611,611,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Ripple-bedded sand or sandstone,patterns/svg/611.svg,patterns/png/611.png
+612,612,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Argillaceous or shaly sandstone,patterns/svg/612.svg,patterns/png/612.png
+613,613,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Calcareous sandstone,patterns/svg/613.svg,patterns/png/613.png
+614,614,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Dolomitic sandstone,patterns/svg/614.svg,patterns/png/614.png
+616,616,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),"Silt, siltstone, or shaly silt",patterns/svg/616.svg,patterns/png/616.png
+617,617,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Calcareous siltstone,patterns/svg/617.svg,patterns/png/617.png
+618,618,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Dolomitic siltstone,patterns/svg/618.svg,patterns/png/618.png
+619,619,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Sandy or silty shale,patterns/svg/619.svg,patterns/png/619.png
+620,620,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Clay or clay shale,patterns/svg/620.svg,patterns/png/620.png
+621,621,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cherty shale,patterns/svg/621.svg,patterns/png/621.png
+622,622,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Dolomitic shale,patterns/svg/622.svg,patterns/png/622.png
+623,623,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Calcareous shale or marl,patterns/svg/623.svg,patterns/png/623.png
+624,624,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Carbonaceous shale,patterns/svg/624.svg,patterns/png/624.png
+625,625,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Oil shale,patterns/svg/625.svg,patterns/png/625.png
+626,626,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Chalk,patterns/svg/626.svg,patterns/png/626.png
+627,627,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Limestone,patterns/svg/627.svg,patterns/png/627.png
+628,628,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Clastic limestone,patterns/svg/628.svg,patterns/png/628.png
+629,629,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Fossiliferous clastic limestone,patterns/svg/629.svg,patterns/png/629.png
+630,630,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Nodular or irregularly bedded limestone,patterns/svg/630.svg,patterns/png/630.png
+631,631,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),"Limestone, irregular (burrow?) fillings of saccharoidal dolomite",patterns/svg/631.svg,patterns/png/631.png
+632,632,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Crossbedded limestone,patterns/svg/632.svg,patterns/png/632.png
+633,633,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cherty crossbedded limestone,patterns/svg/633.svg,patterns/png/633.png
+634,634,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cherty and sandy crossbedded clastic limestone,patterns/svg/634.svg,patterns/png/634.png
+635,635,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Oolitic limestone,patterns/svg/635.svg,patterns/png/635.png
+636,636,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Sandy limestone,patterns/svg/636.svg,patterns/png/636.png
+637,637,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Silty limestone,patterns/svg/637.svg,patterns/png/637.png
+638,638,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Argillaceous or shaly limestone,patterns/svg/638.svg,patterns/png/638.png
+639,639,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cherty limestone (1st option),patterns/svg/639.svg,patterns/png/639.png
+640,640,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cherty limestone (2nd option),patterns/svg/640.svg,patterns/png/640.png
+641,641,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),"Dolomitic limestone, limy dolostone, or limy dolomite",patterns/svg/641.svg,patterns/png/641.png
+642,642,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Dolostone or dolomite,patterns/svg/642.svg,patterns/png/642.png
+643,643,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cross-bedded dolostone or dolomite,patterns/svg/643.svg,patterns/png/643.png
+644,644,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Oolitic dolostone or dolomite,patterns/svg/644.svg,patterns/png/644.png
+645,645,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Sandy dolostone or dolomite,patterns/svg/645.svg,patterns/png/645.png
+646,646,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Silty dolostone or dolomite,patterns/svg/646.svg,patterns/png/646.png
+647,647,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Argillaceous or shaly dolostone or dolomite,patterns/svg/647.svg,patterns/png/647.png
+648,648,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cherty dolostone or dolomite,patterns/svg/648.svg,patterns/png/648.png
+649,649,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Bedded chert (1st option),patterns/svg/649.svg,patterns/png/649.png
+650,650,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Bedded chert (2nd option),patterns/svg/650.svg,patterns/png/650.png
+651,651,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Fossiliferous bedded chert,patterns/svg/651.svg,patterns/png/651.png
+652,652,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Fossiliferous rock,patterns/svg/652.svg,patterns/png/652.png
+653,653,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Diatomaceous rock,patterns/svg/653.svg,patterns/png/653.png
+654,654,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Subgraywacke,patterns/svg/654.svg,patterns/png/654.png
+655,655,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Cross-bedded subgraywacke,patterns/svg/655.svg,patterns/png/655.png
+656,656,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Ripple-bedded subgraywacke,patterns/svg/656.svg,patterns/png/656.png
+657,657,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Peat,patterns/svg/657.svg,patterns/png/657.png
+658,658,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Coal,patterns/svg/658.svg,patterns/png/658.png
+659,659,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Bony coal or impure coal,patterns/svg/659.svg,patterns/png/659.png
+660,660,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Underclay,patterns/svg/660.svg,patterns/png/660.png
+661,661,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Flint clay,patterns/svg/661.svg,patterns/png/661.png
+662,662,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Bentonite,patterns/svg/662.svg,patterns/png/662.png
+663,663,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Glauconite,patterns/svg/663.svg,patterns/png/663.png
+664,664,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Limonite,patterns/svg/664.svg,patterns/png/664.png
+665,665,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Siderite,patterns/svg/665.svg,patterns/png/665.png
+666,666,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Phosphatic-nodular rock,patterns/svg/666.svg,patterns/png/666.png
+667,667,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Gypsum,patterns/svg/667.svg,patterns/png/667.png
+668,668,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Salt,patterns/svg/668.svg,patterns/png/668.png
+669,669,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded sandstone and siltstone,patterns/svg/669.svg,patterns/png/669.png
+670,670,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded sandstone and shale,patterns/svg/670.svg,patterns/png/670.png
+671,671,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded ripple-bedded sandstone and shale,patterns/svg/671.svg,patterns/png/671.png
+672,672,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded shale and silty limestone (shale dominant),patterns/svg/672.svg,patterns/png/672.png
+673,673,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded shale and limestone (shale dominant) (1st option),patterns/svg/673.svg,patterns/png/673.png
+674,674,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded shaleand limestone (shale dominant) (2nd option),patterns/svg/674.svg,patterns/png/674.png
+675,675,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded calcareous shale and limestone (shale dominant),patterns/svg/675.svg,patterns/png/675.png
+676,676,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded silty limestone and shale,patterns/svg/676.svg,patterns/png/676.png
+677,677,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded limestone and shale (1st option),patterns/svg/677.svg,patterns/png/677.png
+678,678,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded limestone and shale (2nd option),patterns/svg/678.svg,patterns/png/678.png
+679,679,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded limestone and shale (limestone dominant),patterns/svg/679.svg,patterns/png/679.png
+680,680,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Interbedded limestone and calcareous shale,patterns/svg/680.svg,patterns/png/680.png
+681,681,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Till or diamicton (1st option),patterns/svg/681.svg,patterns/png/681.png
+682,682,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Till or diamicton (2nd option),patterns/svg/682.svg,patterns/png/682.png
+683,683,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Till or diamicton (3rd option),patterns/svg/683.svg,patterns/png/683.png
+684,684,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Loess (1st option),patterns/svg/684.svg,patterns/png/684.png
+685,685,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Loess (2nd option),patterns/svg/685.svg,patterns/png/685.png
+686,686,default,default,600,Sedimentary lithology patterns (Series 600),lithology (strat columns/sections),Loess (3rd option),patterns/svg/686.svg,patterns/png/686.png
+701,701,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Metamorphism,patterns/svg/701.svg,patterns/png/701.png
+702,702,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Quartzite,patterns/svg/702.svg,patterns/png/702.png
+703,703,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Slate,patterns/svg/703.svg,patterns/png/703.png
+704,704,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Schistose or gneissoid granite,patterns/svg/704.svg,patterns/png/704.png
+705,705,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Schist,patterns/svg/705.svg,patterns/png/705.png
+706,706,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Contorted schist,patterns/svg/706.svg,patterns/png/706.png
+707,707,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Schist and gneiss,patterns/svg/707.svg,patterns/png/707.png
+708,708,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Gneiss,patterns/svg/708.svg,patterns/png/708.png
+709,709,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Contorted gneiss,patterns/svg/709.svg,patterns/png/709.png
+710,710,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),"Soapstone, talc, or serpentinite",patterns/svg/710.svg,patterns/png/710.png
+711,711,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Tuffaceous rock,patterns/svg/711.svg,patterns/png/711.png
+712,712,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Crystal tuff,patterns/svg/712.svg,patterns/png/712.png
+713,713,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Devitrified tuff,patterns/svg/713.svg,patterns/png/713.png
+714,714,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Volcanic breccia and tuff,patterns/svg/714.svg,patterns/png/714.png
+715,715,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Volcanic breccia or agglomerate,patterns/svg/715.svg,patterns/png/715.png
+716,716,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Zeolitic rock,patterns/svg/716.svg,patterns/png/716.png
+717,717,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Basaltic flows,patterns/svg/717.svg,patterns/png/717.png
+719,719,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Granite (2nd option),patterns/svg/719.svg,patterns/png/719.png
+720,720,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Banded igneous rock,patterns/svg/720.svg,patterns/png/720.png
+721,721,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (1st option),patterns/svg/721.svg,patterns/png/721.png
+722,722,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (2nd option),patterns/svg/722.svg,patterns/png/722.png
+723,723,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (3rd option),patterns/svg/723.svg,patterns/png/723.png
+724,724,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (4th option),patterns/svg/724.svg,patterns/png/724.png
+725,725,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (5th option),patterns/svg/725.svg,patterns/png/725.png
+726,726,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (6th option),patterns/svg/726.svg,patterns/png/726.png
+727,727,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (7th option),patterns/svg/727.svg,patterns/png/727.png
+728,728,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Igneous rock (8th option),patterns/svg/728.svg,patterns/png/728.png
+729,729,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Porphyritic rock (1st option),patterns/svg/729.svg,patterns/png/729.png
+730,730,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Porphyritic rock (2nd option),patterns/svg/730.svg,patterns/png/730.png
+731,731,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Vitrophyre,patterns/svg/731.svg,patterns/png/731.png
+732,732,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Quartz,patterns/svg/732.svg,patterns/png/732.png
+733,733,default,default,700,"Metamorphic, igneous, and vein-matter lithology patterns (Series 700)",lithology (strat columns/sections),Ore,patterns/svg/733.svg,patterns/png/733.png
